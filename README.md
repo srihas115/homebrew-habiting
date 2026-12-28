@@ -5,8 +5,12 @@ Official Homebrew tap for [habiting](https://github.com/srihas115/habiting) on m
 ## Install
 
 ```bash
+brew tap srihas115/habiting
+brew trust srihas115/habiting
 brew install --cask srihas115/habiting/habiting
 ```
+
+_(Homebrew 7+ requires `brew trust` once for third-party taps.)_
 
 ### First launch (ad-hoc signed build)
 

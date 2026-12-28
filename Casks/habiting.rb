@@ -7,7 +7,7 @@ cask "habiting" do
   desc "Calm daily habit and quit tracker"
   homepage "https://github.com/srihas115/habiting"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "HabitingMac.app"
 
